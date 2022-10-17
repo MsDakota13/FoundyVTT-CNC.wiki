@@ -7,6 +7,11 @@ since a commander can be taken prisoner, it should be treated as it's own entity
 * Rating: this value depends on fame
 * Weight limit: this value also depends on fame
 * Prisoner: false by default but a commander can be captured once all units have been defeated in his army.
+### Unit (Item)
+Dummy for the actual actor
+* Name
+* Weight
+* Type
 ### Unit (Actor)
 as they are owned y realms, this way they function best. It is much more a resources and tool than an actual entity.
 * Name: each unit has a unique name
@@ -31,11 +36,13 @@ as they are owned y realms, this way they function best. It is much more a resou
 * Feature
 * Garrison
 * Income
-### Army (Actor)
+### Army
 * Commander
 * Movement
 * collection of units
 * Weight
+### Army token (actor)
+* Name of commander
 ### Resource
 tradeable item
 * Name
