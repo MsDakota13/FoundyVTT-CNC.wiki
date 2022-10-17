@@ -29,13 +29,15 @@ as they are owned y realms, this way they function best. It is much more a resou
 * abilities: can be multiple
 * actions: can be multiple
 * reactions: can be multiple
-### Settlement
- get placed at the start of the game and have ownership that need to be tracked.
+### Settlement (Item)
+Dummy information for in inventory to calculate certain thing and reference quickly
 * Name
 * Description
 * Feature
 * Garrison
 * Income
+### Settlement (Actor)
+Get placed at the start of the game and have ownership that need to be tracked.
 ### Army
 * Commander
 * Movement
@@ -81,7 +83,14 @@ Bread of it all. Owns a healthy or possibly unhealthy mix of the above and has s
 Overworld works best as a hex map. Automation like movement should be included. Also references to who owns which tiles and what is in said tile
 
 # tilemap generation for battles
-Units use squares for size, so the battle map needs to use squares. Each tiles is 50 feet. Second of the three butters
+Units use squares for size, so the battle map needs to use squares. Each tiles is 50 feet. 
+### Generator actor
+* has a collection of map items
+* allows parameters to be set for requirements of the map. Think size, biome, features
+* generate button which just picks the map you then can use as battle map
+### BattleMap item
+* contains image of map
+* parameters like biome, size, features
 
 # automated tasks for turns
 Tasks and the outcome of tasks is a big driving force each turn.
