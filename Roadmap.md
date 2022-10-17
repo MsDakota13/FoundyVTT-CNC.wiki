@@ -78,6 +78,17 @@ Buildings are upgrades to settlements. Each realm can have a certain amount of e
 
 # character/realm sheet
 Bread of it all. Owns a healthy or possibly unhealthy mix of the above and has stats and all. This is for both PC and NPC.
+## Sheet itself
+
+## Races (actor)
+These are meant as references in game and for custom races you add yourself.
+* Name
+* Description
+* Attribute score increases
+* Abilities
+* Units (placeholder ones)
+
+## Governments
 
 # hex map automation
 Overworld works best as a hex map. Automation like movement should be included. Also references to who owns which tiles and what is in said tile
@@ -88,6 +99,7 @@ Units use squares for size, so the battle map needs to use squares. Each tiles i
 * has a collection of map items
 * allows parameters to be set for requirements of the map. Think size, biome, features
 * generate button which just picks the map you then can use as battle map
+
 ### BattleMap item
 * contains image of map
 * parameters like biome, size, features
