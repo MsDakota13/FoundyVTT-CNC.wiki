@@ -11,6 +11,8 @@ tradeable item
 can be researched, traded and owned by realms
 ### Artifact
 can be created, traded and owned by realms. Generally only one exists at a time of each with exceptions (like technocracy)
+### Building
+Buildings are upgrades to settlements. Each realm can have a certain amount of each building. Buildings are assigned to a settlement.
 
 # character/realm sheet
 Bread of it all. Owns a healthy or possibly unhealthy mix of the above and has stats and all. This is for both PC and NPC.
