@@ -77,8 +77,8 @@ Buildings are upgrades to settlements. Each realm can have a certain amount of e
 # character/realm sheet
 Bread of it all. Owns a healthy or possibly unhealthy mix of the above and has stats and all. This is for both PC and NPC.
 
-# hex map generation
-Overworld works best as a hex map. We need to program this in somehow with different biomes and all. Each tiel is 8 miles. Also is the first of three butters ~
+# hex map automation
+Overworld works best as a hex map. Automation like movement should be included. Also references to who owns which tiles and what is in said tile
 
 # tilemap generation for battles
 Units use squares for size, so the battle map needs to use squares. Each tiles is 50 feet. Second of the three butters
