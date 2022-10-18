@@ -110,6 +110,12 @@ Tasks and the outcome of tasks is a big driving force each turn.
 * Group major NPC factions together
 * Group minor NPC factions together
 * End turn button
+* Automated roll table for levy tax collecting (see raiding)
+* steal DC calculation depending on defences and level difference
+* table to determine what get's stolen during Raiding
+* Select building you wanna construct before rolling to auto resolve into success or fail
+* exploration table for result. If DC is higher than rolled check, exploration yields nothing
+
 
 # calendar and turn tracker
 Seasons are a big part of the game and so are turns. Each season gets 3 turns and sometimes the turn order matters.
