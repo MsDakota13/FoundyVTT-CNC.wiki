@@ -29,6 +29,7 @@ as they are owned y realms, this way they function best. It is much more a resou
 * abilities: can be multiple
 * actions: can be multiple
 * reactions: can be multiple
+* improvements: can be multiple
 ### Settlement (Item)
 Dummy information for in inventory to calculate certain thing and reference quickly
 * Name
