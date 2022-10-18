@@ -106,6 +106,15 @@ Units use squares for size, so the battle map needs to use squares. Each tiles i
 
 # automated tasks for turns
 Tasks and the outcome of tasks is a big driving force each turn.
+* Group major NPC factions together
+* Group minor NPC factions together
+* End turn button
 
 # calendar and turn tracker
 Seasons are a big part of the game and so are turns. Each season gets 3 turns and sometimes the turn order matters.
+* Turn tracker that shows order
+* Turn tracker that shows when seasons change
+* Turn tracker that shows when year ends
+* Popup when season changes
+* Group major NPC factions together
+* Group minor NPC factions together
