@@ -115,7 +115,25 @@ Tasks and the outcome of tasks is a big driving force each turn.
 * table to determine what get's stolen during Raiding
 * Select building you wanna construct before rolling to auto resolve into success or fail
 * exploration table for result. If DC is higher than rolled check, exploration yields nothing
-
+* repair check against building dc
+* Raise defences (check chapter 7) ~ Requires discussion
+* Tasks left tracker
+* Commander trainer
+* Training section on units?
+* Select artifact you wanna try making for DC
+* Recruiting probably has to remain manual due to the fact it would use three different stats depending on the situation > need to be looked into
+* Select spell level you wanna research before rolling
+* intelligence table for what you'll learn
+* intelligence dc table for the level of detail
+* Influence DC depending on level difference. Outcome can be determined by person initiating the roll
+* Negotiation skill is a one vs one kinda roll, somehow automate this. Only the initiator has to use a task slot
+* negotiation for speech kinda deal (always DC15)
+* Sabotage difficulty based on level difference and passive scouting and passive intelligence of opposing part
+* Sabotage outcome table
+* Sabotage length table
+* Trade check for trade route automation check misc
+* Purchase check and table
+* Hiring mercenaries against recruit DC using trade
 
 # calendar and turn tracker
 Seasons are a big part of the game and so are turns. Each season gets 3 turns and sometimes the turn order matters.
@@ -125,3 +143,6 @@ Seasons are a big part of the game and so are turns. Each season gets 3 turns an
 * Popup when season changes
 * Group major NPC factions together
 * Group minor NPC factions together
+
+# misc
+* trade route automation so that the trade check cna be automated
