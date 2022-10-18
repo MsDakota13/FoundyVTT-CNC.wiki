@@ -132,7 +132,7 @@ Tasks and the outcome of tasks is a big driving force each turn.
 * Sabotage outcome table
 * Sabotage length table
 * Trade check for trade route automation check misc
-* Purchase check and table
+* Purchase check and table > requires homeruling and discussion potentially as not described how this is handled beyond it being an option
 * Hiring mercenaries against recruit DC using trade
 
 # calendar and turn tracker
